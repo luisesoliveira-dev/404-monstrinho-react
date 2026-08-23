@@ -1,5 +1,7 @@
 # Página de Erro 404 — Pelúcias & Cia
 
+🔗 **Acesse o projeto online aqui:** [Demonstração Ao Vivo](https://404-monstrinho-react.vercel.app/)
+
 Projeto criado como estudo de **React**, desenvolvido durante meu processo de aprendizado da biblioteca. A proposta foi construir uma página de erro 404 personalizada, com navbar responsiva, animação em vídeo e um layout adaptado para diferentes tamanhos de tela.
 
 ## 🎯 Sobre o projeto
